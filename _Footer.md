@@ -1,1 +1,1 @@
-L300 - AOAI Developer Wiki: [Home page](https://github.com/LazaUK/AOAI-LangChain-Overview-SDKv1/wiki)
+GitHub Wiki: [Home page](https://github.com/LazaUK/AOAI-LangChain-Overview-SDKv1/wiki)
